@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student System</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+  <div class="logo">
+    <img src="logo.jpg" alt="logo">
+</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#form">Add Student</a></li>
+        <li><a href="#table">Students</a></li>
+    </ul>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</nav>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<h1><nav>🎓 Student Management System</nav></h1>
+
+<!-- DASHBOARD -->
+<div class="dashboard">
+    <div class="card">👨‍🎓 Students: <span id="total">0</span></div>
+    <div class="card">📚 Courses: <span id="courses">0</span></div>
+    <div class="card">📧 Emails: <span id="emails">0</span></div>
+</div>
+
+<!-- FORM -->
+<div class="form" id="form">
+    <h2>Add Student</h2>
+
+    <div class="form-grid">
+
+        <div class="input-box">
+            <input id="name" required>
+            <label>Name</label>
+        </div>
+
+        <div class="input-box">
+            <input id="roll" required>
+            <label>Roll</label>
+        </div>
+
+        <div class="input-box">
+            <input id="course" required>
+            <label>Course</label>
+        </div>
+
+        <div class="input-box">
+            <input id="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="input-box">
+            <input id="mobile" required>
+            <label>Mobile</label>
+        </div>
+
+        <div class="input-box">
+            <select id="state">
+                <option value="">Select State</option>
+            <option>Andhra Pradesh</option>
+            <option>Arunachal Pradesh</option>
+            <option>Assam</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Delhi</option>
+            <option>Goa</option>
+            <option>Gujarat</option>
+            <option>Haryana</option>
+            <option>Himachal Pradesh</option>
+            <option>Jharkhand</option>
+            <option>Karnataka</option>
+            <option>Kerala</option>
+            <option>Madhya Pradesh</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Meghalaya</option>
+            <option>Mizoram</option>
+            <option>Nagaland</option>
+            <option>Odisha</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Tripura</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>West Bengal</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button onclick="addStudent()">Add Student</button>
+</div>
+
+<!-- SEARCH -->
+<div class="search">
+    <input id="search" placeholder="Search..." onkeyup="searchStudent()">
+</div>
+
+<!-- TABLE -->
+<div class="table-box" id="table">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Roll</th>
+<th>Course</th>
+<th>Email</th>
+<th>Mobile</th>
+<th>State</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="data"></tbody>
+</table>
+</div>
+<div id="successBox"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
